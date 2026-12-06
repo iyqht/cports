@@ -1,0 +1,12 @@
+--- a/CMakeLists.txt	2026-12-05 22:12:14.784867239 +0700
++++ b/CMakeLists.txt	2026-12-05 22:12:26.231131499 +0700
+@@ -110,9 +110,4 @@
+ 
+ install(FILES "${CMAKE_CURRENT_BINARY_DIR}/org.fcitx.Fcitx5.Addon.Lotus.metainfo.xml" DESTINATION ${CMAKE_INSTALL_DATADIR}/metainfo)
+ 
+-install(FILES 
+-        LICENSE
+-        DESTINATION ${CMAKE_INSTALL_DATADIR}/licenses/${PROJECT_NAME}
+-)
+-
+ feature_summary(WHAT ALL FATAL_ON_MISSING_REQUIRED_PACKAGES)

@@ -1,0 +1,10 @@
+--- a/lotus/data/case_data.cpp	2026-12-05 21:48:50.327790825 +0700
++++ b/lotus/data/case_data.cpp	2026-12-05 21:47:23.997272166 +0700
+@@ -5,6 +5,7 @@
+  * SPDX-License-Identifier: GPL-3.0-or-later
+  */
+ 
++#include <array>
+ #include "data/case_data.h"
+ 
+ #include <algorithm>

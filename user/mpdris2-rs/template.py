@@ -17,5 +17,4 @@ sha256 = "50ffaa10c47122921ca382beaffa399cb11fa67b42a25f2a117001121ff76662"
 
 
 def post_install(self):
-    self.install_license("COPYING")
     self.install_service(self.files_path / "mpdris2-rs.user")

@@ -1,0 +1,6 @@
+type = process
+command = /usr/bin/fcitx5-lotus-server
+run-as = uinput_proxy
+capabilities = CAP_SYS_NICE,CAP_SYS_PTRACE
+after = udevd
+restart = on-failure
