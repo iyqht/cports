@@ -32,5 +32,9 @@ source = f"{url}/archive/refs/tags/v{pkgver}.tar.gz"
 sha256 = "b12dcbd5a05368e6b60b38802d03334f88534450da2f0f770eda53da48a4e812"
 
 
+def post_build(self):
+    self.install_license("LICENSE")
+
+
 def post_install(self):
     self.install_service(self.files_path / "fcitx5-lotus")
