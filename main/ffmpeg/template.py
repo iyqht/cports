@@ -63,6 +63,7 @@ configure_args = [
     "--enable-libxvid",
     "--enable-libzimg",
     "--enable-lv2",
+    "--enable-hardcoded-tables",
     "--enable-opencl",
     "--enable-openssl",
     "--enable-runtime-cpudetect",
