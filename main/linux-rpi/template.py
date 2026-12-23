@@ -1,6 +1,6 @@
 # update linux-rpi-zfs-bin when bumping
 pkgname = "linux-rpi"
-pkgver = "6.18.65"
+pkgver = "6.18.68"
 pkgrel = 0
 archs = ["aarch64"]
 build_style = "linux_kernel"
@@ -8,7 +8,7 @@ configure_args = ["FLAVOR=rpi", f"RELEASE={pkgrel}"]
 make_dir = "build"
 # necessary for efistub
 make_env = {"CBUILD_BYPASS_STRIP_WRAPPER": "1"}
-_commit = "16ae2649dcfadf9d81445b1177a3191efa3cb82e"
+_commit = "2e93109c62609ebe1c4c1125eb7ecc220cd3be6d"
 hostmakedepends = ["base-kernel-devel"]
 depends = ["base-kernel"]
 provides = ["linux"]
@@ -18,7 +18,7 @@ pkgdesc = (
 license = "GPL-2.0-only"
 url = "https://github.com/raspberrypi/linux"
 source = f"{url}/archive/{_commit}.tar.gz"
-sha256 = "2f33418d3bb302e770a3d1b9863e3ba2367b2e9303e21fdf08eb6b978465d497"
+sha256 = "8cfe53ebb973c5f9e2d51968f70e2a000f5959be9ff3ce2c473fe5341c0344b2"
 # no meaningful checking to be done
 options = [
     "!ci",

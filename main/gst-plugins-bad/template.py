@@ -1,6 +1,6 @@
 pkgname = "gst-plugins-bad"
-pkgver = "1.28.8"
-pkgrel = 0
+pkgver = "1.28.10"
+pkgrel = 1
 build_style = "meson"
 configure_args = [
     "--auto-features=enabled",
@@ -132,7 +132,7 @@ makedepends = [
     "openal-soft-devel",
     "openexr-devel",
     "openjpeg-devel",
-    "openssl3-devel",
+    "openssl4-devel",
     "opus-devel",
     "pango-devel",
     "qrencode-devel",
@@ -153,7 +153,7 @@ pkgdesc = "GStreamer bad plugins"
 license = "LGPL-2.1-or-later"
 url = "https://gstreamer.freedesktop.org"
 source = f"{url}/src/gst-plugins-bad/gst-plugins-bad-{pkgver}.tar.xz"
-sha256 = "670d888bde8242579b0d8e91f60cf337aa7be20ca7c315ebfbdd6e5a9218d104"
+sha256 = "d1f977b31a955f2e4056bf76e4140aedb6514dd4ac6cf827677053b6778b37ae"
 # FIXME int
 hardening = ["!int"]
 # TODO: a few fails, debug later
